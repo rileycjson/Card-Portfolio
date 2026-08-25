@@ -1,13 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 @import 'tailwindcss';
-@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
+.bg-table {
+   background-image:
+      radial-gradient(var(--color-off-green) 3px, transparent 3px),
+      radial-gradient(var(--color-off-green) 3px, transparent 3px);
+   background-size: 50px 50px;
+   background-position:
+      0 0,
+      25px 25px;
+   background-color: var(--color-green);
+}
+
+.text-vertical {
+   writing-mode: vertical-lr;
+   text-orientation: upright;
+   letter-spacing: -0.4em;
+   line-height: 0.6em;
+}
+
+.text-highlight {
+   text-decoration: underline;
+   text-decoration-color: var(--color-red);
+   text-decoration-thickness: 2px;
+   
+}
 
 @theme {
-    --color-*: initial;
-    --color-black: #101010;
-    --color-off-black: #303030;
-    --color-white: #FAF6F0;
-    --color-off-white: #F5EDE2;
-    --color-red: #D8665B;
-    --color-green: #315E47;
+   --font-courier: 'Courier Prime', monospace;
+   --font-inter: 'Inter', sans-serif;
+   --color-black: #2a3133;
+   --color-red: #eb6a5c;
+   --color-white: #fdfdfd;
+   --color-off-white: #c0c7d4;
+   --color-green: #2e614b;
+   --color-off-green: #336d55;
 }
